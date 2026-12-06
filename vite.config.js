@@ -20,7 +20,8 @@ export default defineConfig({
                 android: resolve(__dirname, 'android/index.html'),
                 docs: resolve(__dirname, 'docs/index.html'),
                 blog: resolve(__dirname, 'blog/index.html'),
-                download: resolve(__dirname, 'download/index.html')
+                download: resolve(__dirname, 'download/index.html'),
+                building: resolve(__dirname, 'building/index.html')
             }
         }
     },
